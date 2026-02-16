@@ -3,7 +3,7 @@
 
 ## Inhalte
 Briefing, Ablauf, Bewertung, Repositories Student: innen: <br/>
-https://github.com/digitalideation/KickWeb2026/wiki
+https://github.com/digitalideation/KickWeb2026
 
 ***
 
