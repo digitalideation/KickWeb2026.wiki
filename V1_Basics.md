@@ -75,7 +75,6 @@ Das `<p>`-Element definiert einen Absatz<br/>
 --- | --- | --- | 
 |h1, h2, h3 ... bis h6|Überschrift in abnehmender Wichtigkeit|`<h6>Heading 6</h6>`|
 |p|Absatz|`<p>Absatz</p>`|
-|p|Absatz|`<p>Absatz</p>`|
 |b|Bold (fett)|`<b>fett ausgezeichnet</b>`|
 |a|Link|` <a href="http://google.com" title="Beispiellink" >Link </a>`|
 |br|Umbruch|` <br/>` nur ein Tag, kein öffnender und schliessender Tag|
