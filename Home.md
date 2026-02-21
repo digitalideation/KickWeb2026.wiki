@@ -21,13 +21,13 @@ Mozilla
 ## Unterlagen
 <i> werden fortlaufend verlinkt </i>
 ## Tag1
-* Erste Veranstaltung, HTML und CSS Basics, Editoren 
-* Fonts, Masseinheiten, Verlinkung (Pfade), Images einbinden 
+* <a href="https://github.com/digitalideation/KickWeb2026/wiki/V1_Basics">Erste Veranstaltung, HTML und CSS Basics, Editoren </a>
+* <a href="https://github.com/digitalideation/KickWeb2026/wiki/V1_Fonts">Fonts, Masseinheiten, Verlinkung (Pfade), Images einbinden </a>
 
 
 ## Tag2
-* Layout: Document Flow und Box Model
-* Layout: Flexbox
+* <a href="https://github.com/digitalideation/KickWeb2026/wiki/V2_Document_Flow_BoxModell">Layout: Document Flow und Box Model</a>
+* <a href="https://github.com/digitalideation/KickWeb2026/wiki/V2_Flexbox">Layout: Flexbox</a>
 
 
 
