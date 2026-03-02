@@ -15,6 +15,7 @@ Wei bei Flexbox wird auch bei Grid die Property `display:grid` für das Parent E
     grid-template-columns: 1fr 1fr 1fr; /* 3 Spalten fr für fraction */
     /*grid-template-columns: repeat(3, 1fr); Alternative Schreibweise für oben mit repeat*/
     grid-template-rows: 1fr 1fr 1fr; /* 3 Zeilen */
+    gap:10px; /*Zwischenraum */
     
 }
 .child{

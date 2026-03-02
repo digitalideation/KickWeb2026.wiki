@@ -32,10 +32,10 @@ Mozilla
 
 
 ## Tag3
-* Layout: Grid
-* CSS Transformationen
-* Special (erhöhter Komplexitätsgrad, freiwillig): fixe und flexible Masse und Manipulation von Content  
-* HTML Adressierung, File Pfade 
+* <a href="https://github.com/digitalideation/KickWeb2026/wiki/V3_Grid">Layout: Grid</a>
+* <a href="https://github.com/digitalideation/KickWeb2026/wiki/V3_Transform">CSS Transformationen</a>
+* <a href="https://github.com/digitalideation/KickWeb2026/wiki/V3_Kombination_fixe-flexibleMasse">Special (erhöhter Komplexitätsgrad, freiwillig): fixe und flexible Masse und Manipulation von Content  </a>
+
 
 
 ## Tag4

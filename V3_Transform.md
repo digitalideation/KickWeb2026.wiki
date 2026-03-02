@@ -10,8 +10,8 @@ Der CSS-Datentyp `<transform-function>` stellt eine Transformation dar, die das 
 ```
 
 Wir werden nun die 2D Transformationen einzeln anschauen. 
-Erstelle einen Folder tag5 und darin ueb1-transform.html
-Mach ein Beispiel pro Transformation. Dazu kannst du pro Beispiel jeweils diese Grundstruktur übernehmen.
+Erstelle einen Folder tag3 und darin ueb1-transform.html
+Mach ein Beispiel pro Transformation. Dazu kannst du pro Beispiel jeweils diese Grundstruktur übernehmen. Wir benutzen CSS Grid, um jeweils das transformierte und das nicht transformierte Element (allenfalls überlagert) anzuzeigen.
 
 ```html
     <section>
@@ -95,7 +95,7 @@ Der Fixpunkt, um den das Element rotiert - wie oben erwähnt - wird auch als Tra
 ```css
 /* Beispiel linke obere Ecke*/
 transform-origin: top left;
-/* Beispiel linke obere Ecke*/
+/* Beispiel 50px Distanz nach rechts und nach unten */
 transform-origin: 50px 50px;
 ```
 
