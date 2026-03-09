@@ -99,9 +99,12 @@ Die Transition Properties müssen im Default State des Elements definiert werden
 ```
 
 ### Üben
-1. Arbeite dich zur Repetition durch diese Übungen durch: https://www.w3schools.com/css/exercise.asp?filename=exercise_css3_transitions1 <br/>
+1. Arbeite dich zur Repetition durch diese Übungen durch: https://www.w3schools.com/css/exercise.asp?x=xrcise_css3_transitions1 <br/>
 
 2. Ergänze das Smithson Plakat aus der Transform Übung mit Transitions, die du über die Pseudoklasse `:hover` auslöst.
 
 <br/>
 3. Mach eine Kopie von Sprint 1 und animiere testweise ein Element, eine Partie usw. über das Pseudoelement `:hover`  und die `transition` Eigenschaften.
+<br/><br/>
+4. Baue ein Hamburger Menü mit purem CSS: https://www.youtube.com/watch?v=dAIVbLrAb_U<br/>
+Beispiele Animationen hier: https://codepen.io/tonkec/pen/XXgdoo
