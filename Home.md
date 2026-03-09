@@ -39,18 +39,18 @@ Mozilla
 
 
 ## Tag4
-Interaktionen, Transitions, Animationen
-* Transition
-* Animation
-* Git, GitHub 
-* Media Queries
+
+* <a href="https://github.com/digitalideation/KickWeb2026/wiki/V5_Transition">Transition</a>
+* <a href="https://github.com/digitalideation/KickWeb2026/wiki/V4_Specials">Specials: Sticky, Parallax</a>
+* <a href="https://github.com/digitalideation/KickWeb2026/wiki/V5_GitGithub">Git, GitHub </a>
+
 
 ## Tag5
-* Einstieg JavaScript
-
+* Media Queries
+* Animation
 
 ## Tag6
-
+* Einstieg JavaScript
 
 [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](http://opensource.org/licenses/MIT)
 
