@@ -85,8 +85,11 @@ iteration-count | direction | fill-mode | play-state | name */
 animation: 3s ease-in 1s 2 reverse both paused slidein; 
 ```
 
+### Referenzen
+* https://developer.mozilla.org/de/docs/Web/CSS/Guides/Animations/Using 
+
 ### Üben
-Arbeite dich zur Repetition durch diese Übungen durch: https://www.w3schools.com/css/exercise.asp?filename=exercise_css3_animations1 <br/><br/>
+Arbeite dich zur Repetition durch diese Übungen durch: https://www.w3schools.com/css/exercise.asp?x=xrcise_css3_animations1 <br/><br/>
 <img src="images/smiths.gif" width="300"/><br/>
 
 1. Generiere pro Buchstabe eine Animation, die dreimal wiederholt wird und dann auf dem Endpunkt stehen bleibt. Tipp: `animation-fill-mode: forwards;` 

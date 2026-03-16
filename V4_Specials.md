@@ -19,7 +19,8 @@ Es gibt verschiedene technische Möglichkeiten, einen Parallax Effekt zu erzeuge
 ### 1. Parallax mit background-attachment 
 Das Bild wird nicht über den `img` tag eingebunden, sondern über `background-image`. Durch den Wert `fixed` auf dem Attribut `background-attachment`scrollt der das Bild nicht mit dem Container mit. <br/> Es wird erst durch den nachfolgenden Inhalt verdeckt: <br/>
 
-Beispiel: https://www.w3schools.com/howto/howto_css_parallax.asp
+Erklärung: https://www.w3schools.com/howto/howto_css_parallax.asp <br/>
+Demo: https://www.w3schools.com/howto/tryit.asp?filename=tryhow_css_parallax_percent 
 
 ### 2. Parallax mit JS Libraries 
 Parallax Effekte, die über JavaScript gesteuert werden, geben mehr Kontrolle. So kann ein Element langsamer scrollen und ein anderes schneller – aber beide bewegen sich. <br/>
