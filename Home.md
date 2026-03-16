@@ -46,8 +46,8 @@ Mozilla
 
 
 ## Tag5
-* Media Queries
-* Animation
+* <a href="https://github.com/digitalideation/KickWeb2026/wiki/V5_mediaqueries">Media Queries</a>
+* <a href="https://github.com/digitalideation/KickWeb2026/wiki/V4_Animations">Animation</a>
 
 ## Tag6
 * Einstieg JavaScript
