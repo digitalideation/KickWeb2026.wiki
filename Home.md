@@ -50,7 +50,9 @@ Mozilla
 * <a href="https://github.com/digitalideation/KickWeb2026/wiki/V4_Animations">Animation</a>
 
 ## Tag6
-* Einstieg JavaScript
+* <a href="https://github.com/digitalideation/KickWeb2026/wiki/V6_JavaScriptDOM">DOM</a>
+* <a href="https://github.com/digitalideation/KickWeb2026/wiki/V6_JavaScriptEvent">Events</a>
+* <a href="https://github.com/digitalideation/KickWeb2026/wiki/V6_JavaScriptDOMCSS">Zusammenspiel mit CSS</a>
 
 [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](http://opensource.org/licenses/MIT)
 
