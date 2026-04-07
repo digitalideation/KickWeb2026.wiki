@@ -54,5 +54,8 @@ Mozilla
 * <a href="https://github.com/digitalideation/KickWeb2026/wiki/V6_JavaScriptEvent">Events</a>
 * <a href="https://github.com/digitalideation/KickWeb2026/wiki/V6_JavaScriptDOMCSS">Zusammenspiel mit CSS</a>
 
+## Tag 7
+* <a href="https://github.com/digitalideation/KickWeb2026/wiki/V7_SchlusspraesiAbgabe">Infos zur Abgabe und Schlusspräsentation</a>
+
 [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](http://opensource.org/licenses/MIT)
 
